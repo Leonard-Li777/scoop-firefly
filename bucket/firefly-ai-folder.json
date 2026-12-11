@@ -1,7 +1,7 @@
 {
     "version": "4.0.4",
     "description": "Firefly AI Folder - Local AI file manager for intelligent classification, metadata extraction, and archive organization.",
-    "homepage": "https://github.com/Leonard-Li777/firefly-ai-folder-desktop",
+    "homepage": "https://www.aifolder.net",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
