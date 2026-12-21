@@ -1,12 +1,12 @@
 {
-    "version": "4.2.0",
+    "version": "4.2.1",
     "description": "Firefly AI Folder - Local AI file manager for intelligent classification, metadata extraction, and archive organization.",
     "homepage": "https://www.aifolder.net",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Leonard-Li777/firefly-ai-folder-desktop/releases/download/v4.2.0/firefly-ai-folder-4.2.0-setup-full-x64.exe#/dl.7z",
-            "hash": "6d43eb1a19486a44ea711b4a74b1569a592c6d0d1bb4acf94e7059abf1455eb1"
+            "url": "https://github.com/Leonard-Li777/firefly-ai-folder-desktop/releases/download/v4.2.1/firefly-ai-folder-4.2.1-setup-full-x64.exe#/dl.7z",
+            "hash": "46dcee06bd957ae3321efb26f65e4ac5e8ebdb8dd5cd1e7ac73833e513d15993"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Force -Recurse -ErrorAction SilentlyContinue",
